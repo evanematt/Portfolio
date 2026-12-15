@@ -32,7 +32,7 @@ a { color: inherit; text-decoration: none; }
   filter: blur(14px) saturate(1.05);
   transform: scale(1.04);
 }
-.wallpaper.has-photo { filter: blur(10px) brightness(.35); }
+.wallpaper.has-photo { inset: 0; transform: none; filter: brightness(.72); }
 
 /* ---------- menu bar ---------- */
 .menubar {
