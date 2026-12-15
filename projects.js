@@ -16,7 +16,7 @@ window.SITE = {
     "Click a project to open it, drag icons around the desktop.",
   email: "hello@example.com",
   instagram: "https://instagram.com/",
-  portrait: "assets/portrait.jpg",
+  portrait: "assets/portrait.jpg?v=2026-12-15.2",
 };
 
 window.PROJECTS = [
